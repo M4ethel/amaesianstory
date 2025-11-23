@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial scale=1.0">
+    <script>const pages = {{ pages | tojson }};</script>
+    <script src="{{url_for('static', filename='grr.js')}}"></script>
+    <link rel="stylesheet" href="{{url_for('static', filename='maesian.css')}}">
+    <title>A Maesian Story</title>
+</head>
+<body>
+    <h1>
+    A Maesian Story
+    </h1>
+    <h2>What should we do with the CSS ?
+    </h2>
+    <div id="page-content">
+        <h2 id="page-title"></h2>
+        <p id="page-text"></p>
+    </div>
+    <button onclick="previousPage()">Previous</button>
+    <button onclick="nextPage()">Next</button>
+</body>
+</html>
+
+

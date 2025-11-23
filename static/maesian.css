@@ -1,0 +1,32 @@
+@font-face {
+    font-family:'PixelOperator';
+    src: url("fonts/PixelOperator.ttf") format("truetype");
+}
+body {
+  font-family: 'Courier New';
+  font-weight: bolder;
+  background-color: #d6d6d6; 
+  color: #000000;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+h1 {
+  color: #000000; 
+  font-weight: bold;
+  font-family: 'Courier New';
+  font-size: 65px;
+}
+
+h2 {
+  color: #000000; 
+  font-weight: bold;
+  font-family: 'Courier New';
+}
+
+#page-text {
+  white-space: pre-line;
+  font-size: 18px;
+}
+
